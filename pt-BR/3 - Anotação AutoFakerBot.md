@@ -4,7 +4,7 @@ Anotação com a configuração de geração do bot.
 
 ## Propriedades da anotação
 
-**abstractBotQualifiedName**: Qualified Name da classe que será pai do seu bot, para entender melhor essa configuração clique [aqui](9_-_Customizando_seus_Bots.md).
+**abstractBotQualifiedName**: Qualified Name da classe que será pai do seu bot, para entender melhor essa configuração clique [aqui](9%20-%20Customizando_seus_Bots.md).
 
 **generatedInstance**: Qualified Name da classe que será gerada pelo seu bot ex.: `com.my.domain.model.UserModel`
 
