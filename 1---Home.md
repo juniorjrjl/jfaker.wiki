@@ -103,4 +103,4 @@ public class UserEntityBot extends AbstractBot<UserEntity> {
 Como você percebeu o nosso bot nos permite definir para qualquer campo um dado fixo para os cenários onde precisamos de alguma informação especifica em uma propriedade da nossa classe, para isso usamos os métodos with.
 
 Todos os bots gerados por padrão irão extender a classe
-`AbstractBot` para disponibilizar os métodos auxiliares de customização de propriedades da sua classe, o metodo build sem argumentos para a criação da instância com dados aleatórios e uma sobrecarga que recebe um long como argumento e gera uma lista com X bots, onde x é o número passado como argumento para o build ( para mais informações da classe `AbstractBot` acesse [aqui](9%20-%20Customizando_seus_Bots.md) )
+`AbstractBot` para disponibilizar os métodos auxiliares de customização de propriedades da sua classe, o metodo build sem argumentos para a criação da instância com dados aleatórios e uma sobrecarga que recebe um long como argumento e gera uma lista com X bots, onde x é o número passado como argumento para o build ( para mais informações da classe `AbstractBot` acesse [aqui](pt-BR/9%20-%20Customizando_seus_Bots.md) )
