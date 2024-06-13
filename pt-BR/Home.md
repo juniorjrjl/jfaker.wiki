@@ -8,7 +8,7 @@ A JFaker é uma lib que faz uso de annotation processor para criar classes de bo
 
 vamos imaginar que você esteja testando uma classe que faz o mapeamento de um determinado objeto para outro objeto
 
-exemplo de um código seu o uso de JFaker ( com dados fixos)
+exemplo de um código sem o uso de JFaker ( com dados fixos)
 ```
 // configuraçoes da sua classe com sua lib de testes
 void mapTest(){
@@ -98,9 +98,11 @@ public class UserEntityBot extends AbstractBot<UserEntity> {
 
 ```
 
-É possível popular suas instancias usando outras estratérias ( consultar na documentação a parte onde falamos sobre @BotBuildStrategy)
+É possível popular suas instancias usando outras estratérias ( consultar na documentação a parte onde falamos sobre @BotBuildStrategy [aqui](8%20-%20Anotação%20FieldConfiguration.md))
 
 Como você percebeu o nosso bot nos permite definir para qualquer campo um dado fixo para os cenários onde precisamos de alguma informação especifica em uma propriedade da nossa classe, para isso usamos os métodos with.
 
 Todos os bots gerados por padrão irão extender a classe
-`AbstractBot` para disponibilizar os métodos auxiliares de customização de propriedades da sua classe, o metodo build sem argumentos para a criação da instância com dados aleatórios e uma sobrecarga que recebe um long como argumento e gera uma lista com X bots, onde x é o número passado como argumento para o build ( para mais informações da classe `AbstractBot` acesse [aqui](pt-BR/9%20-%20Customizando_seus_Bots.md) )
+`AbstractBot` para disponibilizar alguns métodos, o metodo build sem argumentos para a criação da instância com dados aleatórios e uma sobrecarga que recebe um long como argumento e gera uma lista com X bots, onde x é o número passado como argumento para o build ( para mais informações da classe `AbstractBot` acesse [aqui](9%20-%20Customizando_seus_Bots.md) )
+
+[english](../en/Home.md)
