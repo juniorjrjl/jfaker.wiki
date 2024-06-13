@@ -103,4 +103,4 @@ All generated bots by defaul extend a class `AbstractBot` to provide some method
 
 Todos os bots gerados por padrão irão extender a classe
 
-[português brasileiro](../pt-BR/Home.md)
+[português brasileiro](../pt-BR/Home)
