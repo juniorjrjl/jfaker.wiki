@@ -1,7 +1,7 @@
 # Introduction
 Welcome a JFaker wiki, here you will find all you need to use JFaker in your projects
 
-## O que é a JFaker
+## What is a JFaker
 
 JFaker is a lib who use annotation processor to create bot class who create instances of your project class with random  data for you worry only to create your test, follow a test example with and without JFaker:
 
