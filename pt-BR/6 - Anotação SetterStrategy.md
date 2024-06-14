@@ -1,4 +1,5 @@
 # net.jfaker.annotation.SetterStrategy
+
 Essa estratégia define que o método build do Bot ira popular sua instancia com dados aleatórios a partir dos setters publicos disponíveis em sua classe, somente a presença dessa configuração já é suficiente para o uso correto dela
 
 ## Propriedades da anotação

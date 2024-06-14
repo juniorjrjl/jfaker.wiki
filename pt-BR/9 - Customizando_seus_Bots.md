@@ -1,9 +1,9 @@
 # Customizando seus Bots
 Todos os Bots gerados irão herdar a classe abstratda `net.jfaker.bot.AbstractBot` que possui 2 métodos:
 
-`build()`: método que gera uma instancia com dados aleatórios, esse método é abstrado e implementado nos Bots gerados.
+`public abstract B build()`: método que gera uma instancia com dados aleatórios.
 
-`build(long size)`: método que gera uma lista de bots usando o método anterior, esse está devidamente implementado na classe
+`public List<B> build(final long size)`: método que gera uma lista de bots usando o método anterior.
 
 Agora vamos imaginar que você precise implementar novos comportamentos em seus Bots. Por exemplo você quer que os Bots gerados já sejam salvos em seu banco de dados, você deseja que seu Bot retorne um json, isso é perfeitamente possível, para isso siga os seguintes passos:
 

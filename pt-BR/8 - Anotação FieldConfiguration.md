@@ -7,4 +7,4 @@ Anotação usada para definir um provider personalizado para alguma propriedade 
 
 **fakerProvider**: código em string que será usado para invokar o provider contido no faker, lembrando que a variável Faker dentro do bot é definida como 'faker', caso queira usar, por exemplo, o nome completo do provider de nomes informe a seguinte string 'faker.name().fullName()'
 
-**BotSource**: Caso sua propriedade seja do tipo de uma classe que você também utilizou para gerar um Bot, informe aqui o Simple name da classe do seu bot, lembrando que essa configuração só funciona para propriedades do tipo da classe ou de classes que herdam de java.util.List do tipo da classe
+**BotSource**: Caso sua propriedade seja do tipo de uma classe (ou java.util.List dessa da classe) que você também utilizou para gerar um Bot, informe aqui o Simple name da classe do seu bot.

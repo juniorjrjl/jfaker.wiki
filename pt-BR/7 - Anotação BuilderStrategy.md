@@ -1,4 +1,5 @@
 # net.jfaker.annotation.BuilderStrategy
+
 Essa estratégia define que a instância será criada a partir de uma classe builder, além de colocar essa anotação será necessário também realizar algumas configurações em suas propriedades
 
 ## Propriedades da anotação
